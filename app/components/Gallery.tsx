@@ -3,22 +3,22 @@ import Image from "next/image";
 const galleryPhotos = [
   {
     id: 1,
-    src: "/images/service-ex.png",//"/images/servico-placeholder.jpg",
+    src: "/images/galeria-5.jpg",//"/images/servico-placeholder.jpg",
     alt: "Procedimento de limpeza de pele profunda",
   },
   {
     id: 2,
-    src: "/images/service-ex.png",//"/images/servico-placeholder.jpg",
+    src: "/images/galeria-6.jpg",//"/images/servico-placeholder.jpg",
     alt: "Sessão de massagem relaxante facial",
   },
   {
     id: 3,
-    src: "/images/service-ex.png",//"/images/servico-placeholder.jpg",
+    src: "/images/galeria-3.jpg",//"/images/servico-placeholder.jpg",
     alt: "Cuidados estéticos personalizados em domicílio",
   },
   {
     id: 4,
-    src: "/images/service-ex.png",//"/images/servico-placeholder.jpg",
+    src: "/images/galeria-4.jpg",//"/images/servico-placeholder.jpg",
     alt: "Tratamento revitalizante para a pele",
   },
 ];
